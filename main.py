@@ -185,7 +185,7 @@ def compute_aupro(
         fprs_s = np.concatenate([fprs_s, [fpr_limit]])
         pros_s = np.concatenate([pros_s, [pros_s[-1]]])
 
-    aupro = np.trapz(pros_s, fprs_s) / fpr_limit
+    aupro = np.trapezoid(pros_s, fprs_s) / fpr_limit  # np.trapz was removed in NumPy 2.4
     return float(aupro)
 
 
