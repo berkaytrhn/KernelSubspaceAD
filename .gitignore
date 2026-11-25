@@ -223,3 +223,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Results of the handcrafted-feature extension (regenerate with extension/handcrafted_ad.py)
+extension_results/
