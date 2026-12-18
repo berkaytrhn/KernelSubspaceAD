@@ -1,0 +1,12 @@
+# Python packages for extension/ (torch is handled by setup_pod.sh: the template's CUDA build is kept).
+# Tested with: Python 3.11, numpy 2.4, scipy 1.17, scikit-learn 1.9, scikit-image 0.26, opencv 5.1,
+# transformers 5.24, matplotlib 3.10. Each run logs the exact versions it used (runs.jsonl).
+numpy>=1.26
+scipy>=1.12
+scikit-learn>=1.5
+scikit-image>=0.23
+opencv-python-headless>=4.9
+transformers>=4.47
+huggingface_hub>=0.26
+matplotlib>=3.8
+psutil>=5.9
